@@ -1,0 +1,179 @@
+
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0f172a;
+}
+
+/* Page background */
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: radial-gradient(
+        circle at top left,
+        #1e3a5f,
+        #0f172a 60%
+    );
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 460px;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+/* Heading */
+.container h1 {
+    font-size: 27px;
+    text-align: center;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Password input section */
+.password-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.password-input {
+    width: 100%;
+    min-width: 0;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #38bdf8;
+    font-size: 16px;
+    font-weight: 600;
+    outline: none;
+}
+
+.password-input:focus {
+    border-color: #38bdf8;
+}
+
+/* Copy button */
+.copy-btn {
+    padding: 0 20px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.copy-btn:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+.copy-btn:active {
+    transform: scale(0.96);
+}
+
+/* Settings */
+.settings {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Checkbox option */
+.option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #e2e8f0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.option input {
+    width: 18px;
+    height: 18px;
+    accent-color: #38bdf8;
+    cursor: pointer;
+}
+
+/* Slider section */
+.length-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.length-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #e2e8f0;
+    font-size: 15px;
+}
+
+.length-value {
+    padding: 5px 12px;
+    border-radius: 7px;
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+/* Range slider */
+.length-slider {
+    width: 100%;
+    accent-color: #38bdf8;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer-text {
+    margin-top: 30px;
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    .container h1 {
+        font-size: 23px;
+    }
+
+    .password-input {
+        font-size: 13px;
+    }
+
+    .copy-btn {
+        padding: 0 14px;
+    }
+}
