@@ -1,16 +1,22 @@
-# React + Vite
+# Login Form
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple login-form demo that checks submitted credentials against a small, hard-coded list of sample users.
 
-Currently, two official plugins are available:
+## React concepts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **`useState`**: Tracks the username and password input values, as well as whether the mock login succeeded.
+- **Controlled inputs**: Each input displays its state value and updates it with `onChange`.
+- **Props and callbacks**: `src/App.jsx` passes the sample users and login state to `LoginForm`; the form calls the passed setter when validation succeeds or fails.
+- **Conditional rendering**: `src/App.jsx` shows the form until the login state changes to success.
+- **Array methods**: `find` checks the submitted credentials against the sample users.
 
-## React Compiler
+> This is a front-end learning example, not real authentication. Credentials are hard-coded and should not be used to protect an application.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the ESLint configuration
+From this folder, install dependencies and start the Vite development server:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```

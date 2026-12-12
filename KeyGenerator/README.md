@@ -1,16 +1,22 @@
-# React + Vite
+# Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React app that generates a customizable password, with options for its length and whether to include numbers, and a button to copy it.
 
-Currently, two official plugins are available:
+## React concepts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **`useState`**: Stores the generated password, the include-numbers setting, and the selected length.
+- **Controlled inputs**: The checkbox and range slider read from React state and update it through `onChange`.
+- **`useEffect`**: Regenerates the password when its length or number-inclusion setting changes.
+- **`useRef`**: Keeps a reference to the password input so the copy action can select its text.
+- **Component composition**: `src/App.jsx` renders the generator component from `src/Homepage/Homepage.jsx`.
 
-## React Compiler
+> Passwords are generated with `Math.random()` for this learning demo. This is not a cryptographically secure password generator.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the ESLint configuration
+From this folder, install dependencies and start the Vite development server:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```

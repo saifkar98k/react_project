@@ -1,0 +1,17 @@
+
+.container {
+  width: 50%;
+}
+
+.navbar_container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+.logo img {
+  width: 120px;
+  height: 40px;
+  object-fit: contain;
+}

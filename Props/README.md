@@ -1,16 +1,20 @@
-# React + Vite
+# Props and User Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React app that displays profile cards from a list of sample users and includes a click counter.
 
-Currently, two official plugins are available:
+## React concepts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Props**: `src/App.jsx` passes the user list to the `Welcome` component as the `user` prop.
+- **Rendering lists**: `src/pages/Welcome.jsx` uses `map` to render a card for every user and assigns each card a key.
+- **`useState`**: `src/App.jsx` stores the counter value.
+- **Event handling and functional updates**: Clicking the counter button calls `setCount` with an updater function based on the previous value.
+- **Component composition**: The app delegates the profile-card UI to `Welcome`.
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+From this folder, install dependencies and start the Vite development server:
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
