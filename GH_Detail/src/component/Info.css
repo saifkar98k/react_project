@@ -1,0 +1,74 @@
+
+body {
+    background: #080816;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 350px;
+    min-height: 400px;
+    padding: 30px;
+    border-radius: 22px;
+    margin: 80px auto;
+
+    /* Neon gradient */
+    background: linear-gradient(
+        135deg,
+        #17143a,
+        #25104a,
+        #101b38
+    );
+
+    /* Neon border */
+    border: 1px solid rgba(0, 255, 255, 0.4);
+
+    /* Neon glow */
+    box-shadow:
+        0 0 15px rgba(0, 255, 255, 0.2),
+        0 0 35px rgba(138, 43, 226, 0.3);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    color: white;
+    text-align: center;
+}
+
+.card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #00f5ff;
+
+    box-shadow: 0 0 20px #00f5ff;
+    object-fit: cover;
+}
+
+.card h1 {
+    color: #00f5ff;
+    text-shadow: 0 0 12px rgba(0, 245, 255, 0.7);
+}
+
+.card h3 {
+    color: #c4b5fd;
+}
+
+.card p {
+    color: #d1d5ff;
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+    box-shadow:
+        0 0 25px rgba(0, 255, 255, 0.35),
+        0 0 50px rgba(138, 43, 226, 0.4);
+}

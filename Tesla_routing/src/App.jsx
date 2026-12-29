@@ -10,7 +10,7 @@ import Charging from "./pages/Charging/Charging";
 import Robotaxi from "./pages/Robotaxi/Robotaxi";
 import Semi from "./pages/Semi/Semi";
 import Discover from "./pages/Discover/Discover";
-
+import User from "./components/User/User";
 function App() {
   return (
     <Routes>
@@ -24,6 +24,7 @@ function App() {
         <Route path="/robotaxi" element={<Robotaxi />} />
         <Route path="/semi" element={<Semi />} />
         <Route path="/discover" element={<Discover />} />
+        <Route path="/user/:id" element={<User/>}/>
 
       </Route>
     </Routes>

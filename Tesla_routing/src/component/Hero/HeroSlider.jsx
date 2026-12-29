@@ -8,8 +8,8 @@ function HeroSlider() {
   const slides = [
     {
       id: 1,
-      title: "Introducing V15",
-      subtitle: "2.99 % APR Available",
+      title: "Full Self-Driving (Supervised)",
+      subtitle: "Introducing v15",
       button1: "Schedule Now",
       button2: "Learn More",
       type: "video",

@@ -49,13 +49,14 @@
   font-weight: 500;
   color: white;
   margin-bottom: 20px;
+  font-size: 48px;
 }
 
 
 .hero-content p {
   text-decoration: underline;
   font-weight: 500;
-
+   font-size: 20px;
     margin-top: 0px;
 }
 
